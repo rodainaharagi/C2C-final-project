@@ -1,6 +1,9 @@
+import { Link } from "react-router-dom";
+
+
 function DestinationCard({ name, image }) {
   return (
-    <div className="destinationcard"
+    <Link to="/hotellist"><div className="destinationcard"
       style={{ backgroundImage: `url(${image})` ,
           width:"100%",
           height:220,
@@ -26,7 +29,7 @@ function DestinationCard({ name, image }) {
 
 
       }}>{name}</h3>
-    </div>
+    </div></Link>
   );
 }
 

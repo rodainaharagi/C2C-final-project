@@ -33,8 +33,9 @@ function Nav(){
                  
              <li><Link to="/home">Home</Link></li> 
              <li> <Link to="/aboutus">About</Link></li>
-             <li><Link to="/contact">Contact</Link></li>
+             {/* <li><Link to="/contact">Contact</Link></li> */}
              <li><Link to="/signin">SignIn</Link></li>
+             <li style={{fontSize:18}}><Link to="/dashboard"><i className="fa-regular fa-circle-user"></i></Link></li>
  
               <li><Link to="/hotellist"> <button style={{
                 backgroundColor:"#16439c",

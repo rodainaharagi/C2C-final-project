@@ -1,12 +1,14 @@
+import { Link } from "react-router-dom";
+
 function Featuredhotels({ image, name, location, price}) {
   return (
     <div className="featuredhotels">
-      <img style={{
+      <Link to="/hoteldetails"><img style={{
           width:"100%",
           height:250,
           borderRadius:15,
         
-      }} src={image} alt={name} className="hotel-image" />
+      }} src={image} alt={name} className="hotel-image" /></Link>
 
       <div className="hotels-data">
        

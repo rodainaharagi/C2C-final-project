@@ -19,12 +19,12 @@ const NextPage = () => {
  
   const activeStyle = {
     ...boxStyle,
-    backgroundColor: '#16439c', // اللون الأزرق من الصورة
+    backgroundColor: '#16439c', 
     color: 'white',
     border: 'none',
   };
 
-  // الأزرار الجانبية (الأسهم)
+
   const navStyle = {
     ...boxStyle,
     backgroundColor: '#F9FAFB',
@@ -33,23 +33,23 @@ const NextPage = () => {
 
   return (
     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '20px' }}>
-      {/* زر السابق */}
+     
       <div style={navStyle}>&lt;</div>
 
-      {/* رقم 1 (النشط) */}
+    
       <div style={activeStyle}>1</div>
 
-      {/* باقي الأرقام */}
+     
       <div style={boxStyle}>2</div>
       <div style={boxStyle}>3</div>
 
-      {/* النقاط */}
+      
       <span style={{ color: '#9CA3AF', margin: '0 8px' }}>...</span>
 
-      {/* الرقم الأخير */}
+      
       <div style={boxStyle}>12</div>
 
-      {/* زر التالي */}
+     
       <div style={navStyle}>&gt;</div>
     </div>
   );
