@@ -108,6 +108,13 @@ export default function SignUp() {
           Sign in
         </button>
       </div>
+<hr />
+      <div style={{display:"flex",justifyContent:"center",flexDirection:"column",alignItems:"center",color:"gray",fontSize:15}}>
+        <p style={{}}>By signing in or creating an account,you agree with our <span > 
+          <a href="">Terms&Condations</a></span> and <span style={{color:"#16439c"}}> 
+            <a href="">Privacy Statment</a></span> </p> 
+    
+       </div>
     </form>
   );
 }
